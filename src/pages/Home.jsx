@@ -132,7 +132,7 @@ function Home() {
               className="rounded-3xl overflow-hidden h-60"
             >
               <img
-                src="/images/img1.jpg"
+                src="/images/img9.jpg"
                 className="w-full h-full object-cover"
                 alt=""
               />
@@ -169,7 +169,7 @@ function Home() {
               className="rounded-3xl overflow-hidden h-60"
             >
               <img
-                src="/images/img2.jpg"
+                src="/images/img8.jpg"
                 className="w-full h-full object-cover"
                 alt=""
               />

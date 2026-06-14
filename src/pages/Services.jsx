@@ -83,7 +83,7 @@ function Services() {
       <section
         className="relative py-28 bg-fixed bg-cover bg-center"
         style={{
-          backgroundImage: "url('/images/img1.jpg')",
+          backgroundImage: "url('/images/img10.jpg')",
         }}
       >
         <div className="absolute inset-0 bg-black/70"></div>

@@ -1,5 +1,17 @@
 import { motion } from "framer-motion";
 import StatsSection from "../components/StatsSection";
+import {
+  FaHome,
+  FaBuilding,
+  FaIndustry,
+  FaWater,
+  FaTools,
+  FaBolt,
+  FaFileSignature,
+  FaDraftingCompass,
+  FaUserTie,
+} from "react-icons/fa";
+
 function About() {
   return (
     <>
@@ -8,7 +20,7 @@ function About() {
         className="relative py-24 bg-cover bg-center"
         style={{
           backgroundImage:
-            "url('images/img1.jpg')",
+            "url('images/img11.jpg')",
         }}
       >
         <div className="absolute inset-0 bg-black/60"></div>
@@ -114,49 +126,183 @@ function About() {
       </section>
 
       {/* Services Expertise */}
-      <section className="py-20">
-        <div className="max-w-7xl mx-auto px-6">
+      <section className="py-24 bg-linear-to-b from-white via-[#f8fbff] to-white overflow-hidden">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
-          <div className="text-center mb-14">
-            <h2 className="text-4xl font-bold text-[#045097]">
-              Our Expertise
-            </h2>
+    {/* Heading */}
 
-            <p className="text-gray-600 mt-4">
-              Complete Solar Energy Solutions Under One Roof
-            </p>
+    <motion.div
+      initial={{ opacity: 0, y: 50 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.7 }}
+      viewport={{ once: true }}
+      className="text-center mb-16"
+    >
+      <h2 className="text-4xl md:text-5xl font-bold bg-linear-to-r from-[#045097] via-[#1092CF] to-[#FFE205] bg-clip-text text-transparent">
+        Our Expertise
+      </h2>
+
+      <p className="text-gray-600 mt-5 text-lg max-w-3xl mx-auto">
+        Complete Solar Energy Solutions Under One Roof with
+        advanced technology, expert consultation and reliable support.
+      </p>
+    </motion.div>
+
+    {/* Cards */}
+
+    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      {[
+        {
+          icon: <FaHome />,
+          title: "Residential Solar Systems",
+        },
+        {
+          icon: <FaBuilding />,
+          title: "Commercial Solar Projects",
+        },
+        {
+          icon: <FaIndustry />,
+          title: "Industrial Solar Installations",
+        },
+        {
+          icon: <FaWater />,
+          title: "Solar Water Pumping Solutions",
+        },
+        {
+          icon: <FaTools />,
+          title: "Solar Maintenance Services",
+        },
+        {
+          icon: <FaBolt />,
+          title: "Net Metering Assistance",
+        },
+        {
+          icon: <FaFileSignature />,
+          title: "Government Subsidy Support",
+        },
+        {
+          icon: <FaDraftingCompass />,
+          title: "Solar System Design",
+        },
+        {
+          icon: <FaUserTie />,
+          title: "Solar Consultation Services",
+        },
+      ].map((item, index) => (
+        <motion.div
+          key={index}
+          initial={{ opacity: 0, y: 60 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{
+            duration: 0.5,
+            delay: index * 0.08,
+          }}
+          viewport={{ once: true }}
+          whileHover={{
+            y: -10,
+            scale: 1.03,
+          }}
+          className="
+            group
+            relative
+            overflow-hidden
+            rounded-3xl
+            bg-white
+            p-8
+            shadow-lg
+            border
+            border-gray-100
+            hover:border-[#1092CF]
+            transition-all
+            duration-500
+          "
+        >
+          {/* Glow Effect */}
+
+          <div className="
+            absolute
+            inset-0
+            bg-linear-to-br
+            from-[#FFE205]/10
+            via-[#1092CF]/5
+            to-[#045097]/10
+            opacity-0
+            group-hover:opacity-100
+            transition-all
+            duration-500
+          " />
+
+          {/* Icon */}
+
+          <div
+            className="
+              relative
+              w-16 h-16
+              flex items-center justify-center
+              rounded-2xl
+              bg-linear-to-r
+              from-[#FFE205]
+              to-[#FFFE33]
+              text-[#045097]
+              text-3xl
+              shadow-lg
+              group-hover:rotate-12
+              transition-all
+              duration-500
+            "
+          >
+            {item.icon}
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+          {/* Title */}
 
-            {[
-              "Residential Solar Systems",
-              "Commercial Solar Projects",
-              "Industrial Solar Installations",
-              "Solar Water Pumping Solutions",
-              "Solar Maintenance Services",
-              "Net Metering Assistance",
-              "Government Subsidy Support",
-              "Solar System Design",
-              "Solar Consultation Services",
-            ].map((service, index) => (
-              <div
-                key={index}
-                data-aos="zoom-in"
-                className="bg-white rounded-xl p-6 shadow-lg hover:-translate-y-2 transition-all duration-300"
-              >
-                <div className="text-3xl mb-4 text-[#1092CF]">☀️</div>
+          <h3
+            className="
+              relative
+              mt-6
+              text-xl
+              font-bold
+              bg-linear-to-r
+              from-[#045097]
+              to-[#1092CF]
+              bg-clip-text
+              text-transparent
+            "
+          >
+            {item.title}
+          </h3>
 
-                <h3 className="text-xl font-semibold text-[#045097]">
-                  {service}
-                </h3>
-              </div>
-            ))}
+          {/* Description */}
 
-          </div>
+          <p className="relative mt-4 text-gray-600 leading-7">
+            Professional solar solutions designed to maximize
+            energy efficiency, savings and long-term performance.
+          </p>
 
-        </div>
-      </section>
+          {/* Bottom Line */}
+
+          <div
+            className="
+              relative
+              mt-6
+              h-1
+              w-0
+              bg-linear-to-r
+              from-[#FFE205]
+              to-[#1092CF]
+              group-hover:w-full
+              transition-all
+              duration-500
+            "
+          />
+        </motion.div>
+      ))}
+
+    </div>
+
+  </div>
+</section>
 
       {/* Why Choose Us */}
       <section className="py-20 bg-[#045097]">
