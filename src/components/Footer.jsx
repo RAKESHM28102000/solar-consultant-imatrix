@@ -43,7 +43,7 @@ function Footer() {
             <div className="flex gap-4 mt-6">
 
               <a
-                href="#"
+                href="https://www.instagram.com/"
                 target="_blank"
                 rel="noreferrer"
                 className="bg-white text-[#045097] p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
@@ -52,7 +52,7 @@ function Footer() {
               </a>
 
               <a
-                href="#"
+                href="https://www.instagram.com/"
                 target="_blank"
                 rel="noreferrer"
                 className="bg-white text-[#045097] p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
@@ -61,7 +61,7 @@ function Footer() {
               </a>
 
               <a
-                href="#"
+                href="https://www.instagram.com/"
                 target="_blank"
                 rel="noreferrer"
                 className="bg-white text-[#045097] p-3 rounded-full hover:bg-[#FFE205] transition duration-300"

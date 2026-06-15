@@ -50,7 +50,7 @@ function StatsSection() {
       gradient: "from-[#045097] to-[#1092CF]",
     },
     {
-      number: 500,
+      number: 600,
       suffix: "+",
       title: "Solar Installations",
       gradient: "from-[#1092CF] to-[#045097]",

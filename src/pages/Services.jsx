@@ -5,7 +5,7 @@ function Services() {
   const services = [
     {
       title: "Residential Solar Solutions",
-      image: "/images/i1.jpeg",
+      image: "/images/residential-solar1.jpg",
       description:
         "Reduce your monthly electricity bills and increase property value with customized rooftop solar systems designed specifically for homes.",
       features: [
@@ -17,7 +17,7 @@ function Services() {
     },
     {
       title: "Commercial Solar Solutions",
-      image: "/images/i2.jpeg",
+      image: "/images/commercialsolar.jpeg",
       description:
         "Lower operational costs and improve sustainability with high-performance solar power systems for commercial establishments.",
       features: [
@@ -29,7 +29,7 @@ function Services() {
     },
     {
       title: "Industrial Solar Projects",
-      image: "/images/i3.jpeg",
+      image: "/images/industrialsolar.jpg",
       description:
         "Large-scale solar energy systems designed to maximize energy production and long-term savings for industries.",
       features: [
@@ -41,7 +41,7 @@ function Services() {
     },
     {
       title: "Solar Maintenance Services",
-      image: "/images/i4.jpeg",
+      image: "/images/maintainencesolar.jpg",
       description:
         "Regular inspections, cleaning, monitoring, and preventive maintenance to ensure peak solar system performance.",
       features: [
@@ -53,7 +53,7 @@ function Services() {
     },
     {
       title: "Net Metering Support",
-      image: "/images/i3.jpeg",
+      image: "/images/netmetering.jpeg",
       description:
         "Complete assistance with approvals, documentation, and grid connectivity for net metering.",
       features: [
@@ -64,16 +64,16 @@ function Services() {
       ],
     },
     {
-      title: "Government Subsidy Assistance",
-      image: "/images/i3.jpeg",
-      description:
-        "Guidance and support to help eligible customers avail government solar subsidy benefits.",
-      features: [
-        "Eligibility Check",
-        "Documentation Support",
-        "Application Guidance",
-        "Subsidy Processing",
-      ],
+  title: "Solar Rental Services & AMC",
+  image: "/images/solaramc.jpeg",
+  description:
+    "Flexible solar rental services and professional AMC support designed to provide uninterrupted solar power generation, regular maintenance, and optimal system efficiency.",
+  features: [
+    "Customized Rental Solutions",
+    "Routine System Inspections",
+    "Cleaning & Maintenance",
+    "Technical Support & Repairs",
+  ],
     },
   ];
 

@@ -169,7 +169,7 @@ function Home() {
               className="rounded-3xl overflow-hidden h-60"
             >
               <img
-                src="/images/img8.jpg"
+                src="/images/citysolar.jpeg"
                 className="w-full h-full object-cover"
                 alt=""
               />

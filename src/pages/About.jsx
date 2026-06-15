@@ -4,13 +4,13 @@ import {
   FaHome,
   FaBuilding,
   FaIndustry,
-  FaWater,
   FaTools,
   FaBolt,
   FaFileSignature,
   FaDraftingCompass,
   FaUserTie,
 } from "react-icons/fa";
+import { Link } from "react-router-dom";
 
 function About() {
   return (
@@ -164,10 +164,6 @@ function About() {
         {
           icon: <FaIndustry />,
           title: "Industrial Solar Installations",
-        },
-        {
-          icon: <FaWater />,
-          title: "Solar Water Pumping Solutions",
         },
         {
           icon: <FaTools />,
@@ -362,12 +358,17 @@ function About() {
             with a customized solar solution from iMatrix Consultancy.
           </p>
 
-          <a
-            href="/contact"
-            className="inline-block mt-8 bg-[#FFE205] text-[#045097] font-bold px-8 py-4 rounded-full hover:scale-105 transition"
+         <Link
+            to="/contact"
+            className="inline-block mt-8 bg-[#FFE205] text-[#045097] font-bold px-8 py-4 rounded-full hover:scale-105           transition duration-300"
           >
             Get Free Consultation
-          </a>
+          </Link>
+         
+          
+         
+         
+         
 
         </div>
 

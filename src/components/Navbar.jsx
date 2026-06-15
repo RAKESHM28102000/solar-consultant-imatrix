@@ -20,19 +20,30 @@ function Navbar() {
 
         <div className="flex justify-between items-center h-20">
 
-          {/* Logo */}
+         {/* Logo + Company Name */}
 
           <Link
             to="/"
-            className="transition-all duration-300 hover:scale-105"
+            className="flex items-center gap-3 transition-all duration-300 hover:scale-105"
           >
             <img
               src="/logo.jpeg"
               alt="iMatrix Consultancy"
               className="h-14 object-contain rounded-xl bg-white p-1 shadow-[0_0_15px_rgba(255,226,5,0.4)]"
             />
-          </Link>
 
+            {/* Desktop Company Name */}
+
+            <div className="hidden md:block">
+              <h1 className="text-xl lg:text-2xl font-bold bg-gradient-to-r from-[#FFE205] via-[#FFFE33] to-white bg-clip-text text-transparent leading-tight">
+                iMatrix Consultancy
+              </h1>
+
+              <p className="text-xs text-white/80 tracking-wider">
+                Solar Energy Solutions
+              </p>
+            </div>
+          </Link>
           {/* Desktop Menu */}
 
           <div className="hidden md:flex items-center gap-10 font-semibold">
