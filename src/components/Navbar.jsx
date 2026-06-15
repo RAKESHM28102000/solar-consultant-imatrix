@@ -35,7 +35,7 @@ function Navbar() {
             {/* Desktop Company Name */}
 
             <div className="hidden md:block">
-              <h1 className="text-xl lg:text-2xl font-bold bg-gradient-to-r from-[#FFE205] via-[#FFFE33] to-white bg-clip-text text-transparent leading-tight">
+              <h1 className="text-xl lg:text-2xl font-bold bg-linear-to-r from-[#FFE205] via-[#FFFE33] to-yellow-400 bg-clip-text text-transparent leading-tight">
                 iMatrix Consultancy
               </h1>
 
