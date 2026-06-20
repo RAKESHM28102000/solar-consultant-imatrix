@@ -310,7 +310,7 @@ function About() {
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
 
             {[
-              "13+ Years Experience",
+              "18+ Years Experience",
               "Certified Installation Team",
               "Premium Tier-1 Solar Panels",
               "Competitive Pricing",
