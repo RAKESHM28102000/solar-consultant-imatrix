@@ -44,7 +44,7 @@ function Counter({ end, suffix = "" }) {
 function StatsSection() {
   const stats = [
     {
-      number: 13,
+      number: 18,
       suffix: "+",
       title: "Years Experience",
       gradient: "from-[#D4AF37] to-[#FFD700]",

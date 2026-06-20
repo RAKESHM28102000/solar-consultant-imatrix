@@ -219,7 +219,7 @@ function Home() {
         <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6 mt-12">
 
           {[
-            "13+ Years Experience",
+            "18+ Years Experience",
             "Tier-1 Solar Panels",
             "Certified Team",
             "Warranty Support",
