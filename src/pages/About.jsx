@@ -30,7 +30,7 @@ function About() {
             initial={{ opacity: 0, y: 60 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="text-4xl md:text-6xl font-bold text-[#FFE205]"
+            className="text-4xl md:text-6xl font-bold text-accent"
           >
             About iMatrix Consultancy
           </motion.h1>
@@ -43,7 +43,7 @@ function About() {
       </section>
 
       {/* Company Overview */}
-      <section className="py-20 bg-white">
+      <section className="py-20">
         <div className="max-w-7xl mx-auto px-6">
 
           <div className="grid lg:grid-cols-2 gap-12 items-center">
@@ -52,22 +52,22 @@ function About() {
               <img
                 src="/images/img2.jpg"
                 alt="Solar Installation"
-                className="rounded-2xl shadow-xl w-full"
+                className="rounded-2xl ring-2 ring-amber-500 shadow-xl w-full"
               />
             </div>
 
             <div data-aos="fade-left">
-              <h2 className="text-4xl font-bold text-[#045097] mb-6">
+              <h2 className="text-4xl font-bold text-accent mb-6">
                 Your Trusted Solar Energy Partner
               </h2>
 
-              <p className="text-gray-700 leading-8 mb-5">
+              <p className="text-white leading-8 mb-5">
                 iMatrix Consultancy is a leading solar energy solutions provider
                 committed to helping customers achieve energy independence
                 through reliable and cost-effective solar power systems.
               </p>
 
-              <p className="text-gray-700 leading-8">
+              <p className="text-white leading-8">
                 With extensive experience in the renewable energy sector,
                 we provide complete solar solutions from consultation and
                 system design to installation, maintenance, net metering,
@@ -81,7 +81,7 @@ function About() {
       </section>
 
       {/* Mission & Vision */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20">
         <div className="max-w-7xl mx-auto px-6">
 
           <div className="grid md:grid-cols-2 gap-10">
@@ -90,13 +90,13 @@ function About() {
               initial={{ opacity: 0, x: -80 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
-              className="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-[#FFE205]"
+              className="text-accent ring-2 ring-amber-300 p-8 rounded-2xl shadow-lg border-t-4 border-amber-300"
             >
-              <h3 className="text-3xl font-bold text-[#045097] mb-4">
+              <h3 className="text-3xl font-bold text-accent mb-4">
                 Our Mission
               </h3>
 
-              <p className="text-gray-700 leading-8">
+              <p className="text-white leading-8">
                 To make clean, renewable energy affordable and accessible
                 for every home, business, and industry while reducing
                 dependence on conventional power sources.
@@ -107,13 +107,13 @@ function About() {
               initial={{ opacity: 0, x: 80 }}
               whileInView={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8 }}
-              className="bg-white p-8 rounded-2xl shadow-lg border-t-4 border-[#1092CF]"
+              className="bg-accent p-8 rounded-2xl shadow-lg border-t-4 border-amber-300"
             >
-              <h3 className="text-3xl font-bold text-[#045097] mb-4">
+              <h3 className="text-3xl font-bold text-dark mb-4">
                 Our Vision
               </h3>
 
-              <p className="text-gray-700 leading-8">
+              <p className="text-dark leading-8">
                 To become one of India's most trusted solar energy companies
                 by delivering innovative, sustainable, and customer-focused
                 renewable energy solutions.
@@ -126,7 +126,7 @@ function About() {
       </section>
 
       {/* Services Expertise */}
-      <section className="py-24 bg-linear-to-b from-white via-[#f8fbff] to-white overflow-hidden">
+      <section className="py-24 overflow-hidden">
   <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
     {/* Heading */}
@@ -138,11 +138,11 @@ function About() {
       viewport={{ once: true }}
       className="text-center mb-16"
     >
-      <h2 className="text-4xl md:text-5xl font-bold bg-linear-to-r from-[#045097] via-[#1092CF] to-[#FFE205] bg-clip-text text-transparent">
+      <h2 className="text-4xl md:text-5xl font-bold bg-accent bg-clip-text text-transparent">
         Our Expertise
       </h2>
 
-      <p className="text-gray-600 mt-5 text-lg max-w-3xl mx-auto">
+      <p className="text-white mt-5 text-lg max-w-3xl mx-auto">
         Complete Solar Energy Solutions Under One Roof with
         advanced technology, expert consultation and reliable support.
       </p>
@@ -204,12 +204,12 @@ function About() {
             relative
             overflow-hidden
             rounded-3xl
-            bg-white
+            bg-accent
             p-8
             shadow-lg
             border
             border-gray-100
-            hover:border-[#1092CF]
+            hover:border-[#fffb14]
             transition-all
             duration-500
           "
@@ -219,10 +219,8 @@ function About() {
           <div className="
             absolute
             inset-0
-            bg-linear-to-br
-            from-[#FFE205]/10
-            via-[#1092CF]/5
-            to-[#045097]/10
+            bg-white
+            backdrop-blur-lg
             opacity-0
             group-hover:opacity-100
             transition-all
@@ -240,7 +238,7 @@ function About() {
               bg-linear-to-r
               from-[#FFE205]
               to-[#FFFE33]
-              text-[#045097]
+              text-dark
               text-3xl
               shadow-lg
               group-hover:rotate-12
@@ -259,9 +257,7 @@ function About() {
               mt-6
               text-xl
               font-bold
-              bg-linear-to-r
-              from-[#045097]
-              to-[#1092CF]
+              bg-dark 
               bg-clip-text
               text-transparent
             "
@@ -271,7 +267,7 @@ function About() {
 
           {/* Description */}
 
-          <p className="relative mt-4 text-gray-600 leading-7">
+          <p className="relative mt-4 text-dark leading-7">
             Professional solar solutions designed to maximize
             energy efficiency, savings and long-term performance.
           </p>
@@ -285,8 +281,8 @@ function About() {
               h-1
               w-0
               bg-linear-to-r
-              from-[#FFE205]
-              to-[#1092CF]
+              from-[#ffffff]
+              to-[#fff539]
               group-hover:w-full
               transition-all
               duration-500
@@ -298,14 +294,15 @@ function About() {
     </div>
 
   </div>
+
 </section>
 
       {/* Why Choose Us */}
-      <section className="py-20 bg-[#045097]">
+      <section className="py-20">
         <div className="max-w-7xl mx-auto px-6">
 
           <div className="text-center mb-14">
-            <h2 className="text-4xl font-bold text-[#FFE205]">
+            <h2 className="text-4xl font-bold text-accent">
               Why Choose iMatrix Consultancy?
             </h2>
           </div>
@@ -326,9 +323,9 @@ function About() {
             ].map((item, index) => (
               <div
                 key={index}
-                className="bg-white p-6 rounded-xl text-center shadow-lg"
+                className="bg-accent p-6 rounded-xl text-center ring-2 ring-cyan-400 shadow-lg"
               >
-                <span className="text-[#045097] font-semibold">
+                <span className="text-dark font-semibold">
                   {item}
                 </span>
               </div>
@@ -345,11 +342,11 @@ function About() {
 
 
       {/* Call To Action */}
-      <section className="py-20 bg-linear-to-r from-[#045097] to-[#1092CF]">
+      <section className="py-20">
 
         <div className="max-w-5xl mx-auto text-center px-6">
 
-          <h2 className="text-4xl md:text-5xl font-bold text-[#FFE205]">
+          <h2 className="text-4xl md:text-5xl font-bold text-accent">
             Ready to Switch to Solar?
           </h2>
 
@@ -360,7 +357,7 @@ function About() {
 
          <Link
             to="/contact"
-            className="inline-block mt-8 bg-[#FFE205] text-[#045097] font-bold px-8 py-4 rounded-full hover:scale-105           transition duration-300"
+            className="inline-block mt-8 ring-1 ring-cyan-400 bg-accent text-dark font-bold px-8 py-4 rounded-full hover:scale-105           transition duration-300"
           >
             Get Free Consultation
           </Link>

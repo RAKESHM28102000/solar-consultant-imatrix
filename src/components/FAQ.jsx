@@ -38,7 +38,7 @@ function FAQ() {
   };
 
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-20">
 
       <div className="max-w-5xl mx-auto px-6">
 
@@ -46,11 +46,11 @@ function FAQ() {
           className="text-center mb-14"
           data-aos="fade-up"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-[#045097]">
+          <h2 className="text-4xl md:text-5xl font-bold text-white">
             Frequently Asked Questions
           </h2>
 
-          <p className="mt-4 text-gray-600">
+          <p className="mt-4 text-secondary ">
             Find answers to common questions about solar energy systems.
           </p>
         </div>
@@ -62,20 +62,20 @@ function FAQ() {
               key={index}
               layout
               data-aos="fade-up"
-              className="bg-white rounded-xl shadow-md overflow-hidden"
+              className="bg-accent rounded-xl shadow-md overflow-hidden"
             >
               <button
                 onClick={() => toggleFAQ(index)}
                 className="w-full flex justify-between items-center p-5 text-left"
               >
-                <h3 className="font-semibold text-lg text-[#045097] pr-4">
+                <h3 className="font-semibold text-lg text-dark pr-4">
                   {faq.question}
                 </h3>
 
                 {activeIndex === index ? (
-                  <FaChevronUp className="text-[#1092CF]" />
+                  <FaChevronUp className="text-dark" />
                 ) : (
-                  <FaChevronDown className="text-[#1092CF]" />
+                  <FaChevronDown className="text-dark" />
                 )}
               </button>
 
@@ -98,7 +98,7 @@ function FAQ() {
                       duration: 0.3,
                     }}
                   >
-                    <div className="px-5 pb-5 text-gray-700 leading-7 border-t border-gray-100">
+                    <div className="px-5 pb-5 text-dark leading-7 border-t border-gray-100">
                       <p className="pt-4">
                         {faq.answer}
                       </p>

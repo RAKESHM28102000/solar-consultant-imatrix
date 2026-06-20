@@ -7,3 +7,87 @@ body {
 #root {
   overflow-x: hidden;
 }
+:root {
+  /* Main Colors */
+
+  --primary: #111827; /* Rich Black */
+  --secondary: #D4AF37; /* Luxury Gold */
+  --accent: #FFD700; /* Bright Gold */
+
+  --white: #FFFFFF;
+  --dark: #0F0F0F;
+
+  /* Gradient Colors */
+
+  --gradient-primary: linear-gradient(
+    135deg,
+    #111827,
+    #1F2937
+  );
+
+  --gradient-gold: linear-gradient(
+    135deg,
+    #B8860B,
+    #FFD700
+  );
+
+  --gradient-luxury: linear-gradient(
+    135deg,
+    #111827,
+    #D4AF37
+  );
+}
+
+/* ==========================
+   BACKGROUND CLASSES
+========================== */
+
+.bg-primary {
+  background-color: var(--primary);
+}
+
+.bg-secondary {
+  background-color: var(--secondary);
+}
+
+.bg-accent {
+  background-color: var(--accent);
+}
+.bg-dark {
+  background-color: var(--dark);
+}
+
+/* ==========================
+   TEXT CLASSES
+========================== */
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-secondary {
+  color: var(--secondary);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.text-dark {
+  color: var(--dark);
+}
+/* ==========================
+   GRADIENT CLASSES
+========================== */
+
+.gradient-primary {
+  background: var(--gradient-primary);
+}
+
+.gradient-gold {
+  background: var(--gradient-gold);
+}
+
+.gradient-luxury {
+  background: var(--gradient-luxury);
+}

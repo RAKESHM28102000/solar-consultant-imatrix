@@ -56,7 +56,7 @@ function Process() {
   ];
 
   return (
-    <section className="py-20 bg-gray-50">
+    <section className="py-20">
 
       <div className="max-w-7xl mx-auto px-6">
 
@@ -64,11 +64,11 @@ function Process() {
           className="text-center mb-16"
           data-aos="fade-up"
         >
-          <h2 className="text-4xl md:text-5xl font-bold text-[#045097]">
+          <h2 className="text-4xl md:text-5xl font-bold text-accent">
             How We Work
           </h2>
 
-          <p className="mt-4 text-gray-600 max-w-3xl mx-auto">
+          <p className="mt-4 text-white max-w-3xl mx-auto">
             Our streamlined process ensures a smooth and hassle-free
             transition to clean solar energy.
           </p>
@@ -87,29 +87,29 @@ function Process() {
               transition={{
                 duration: 0.3,
               }}
-              className="relative bg-white rounded-2xl shadow-lg p-8 overflow-hidden"
+              className="relative bg-accent ring-1 ring-cyan-400 shadow-green-400 rounded-2xl shadow-lg p-8 overflow-hidden"
             >
               {/* Step Number */}
 
-              <div className="absolute top-0 right-0 bg-[#FFE205] text-[#045097] font-bold px-4 py-2 rounded-bl-xl">
+              <div className="absolute top-0 right-0 gradient-gold text-dark font-bold px-4 py-2 rounded-bl-xl">
                 {step.id}
               </div>
 
               {/* Icon */}
 
-              <div className="w-16 h-16 rounded-full bg-[#045097] text-[#FFE205] flex items-center justify-center text-2xl mb-6">
+              <div className="w-16 h-16 rounded-full bg-dark text-accent flex items-center justify-center text-2xl mb-6">
                 {step.icon}
               </div>
 
               {/* Title */}
 
-              <h3 className="text-xl font-bold text-[#045097] mb-4">
+              <h3 className="text-xl font-bold text-dark mb-4">
                 {step.title}
               </h3>
 
               {/* Description */}
 
-              <p className="text-gray-600 leading-7">
+              <p className="text-dark leading-7">
                 {step.description}
               </p>
 

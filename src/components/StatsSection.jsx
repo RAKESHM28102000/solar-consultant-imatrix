@@ -47,30 +47,30 @@ function StatsSection() {
       number: 13,
       suffix: "+",
       title: "Years Experience",
-      gradient: "from-[#045097] to-[#1092CF]",
+      gradient: "from-[#D4AF37] to-[#FFD700]",
     },
     {
       number: 600,
       suffix: "+",
       title: "Solar Installations",
-      gradient: "from-[#1092CF] to-[#045097]",
+      gradient: "from-white to-white",
     },
     {
       number: 1000,
       suffix: "+",
       title: "Happy Customers",
-      gradient: "from-[#045097] to-[#1092CF]",
+      gradient: "from-[#D4AF37] to-[#FFD700]",
     },
     {
       number: 25,
       suffix: "+",
       title: "Years System Life",
-      gradient: "from-[#1092CF] to-[#045097]",
+      gradient: "from-white to-white",
     },
   ];
 
   return (
-    <section className="py-20 bg-linear-to-br from-white via-blue-50 to-yellow-50 overflow-hidden">
+    <section className="py-20 overflow-hidden">
       <div className="max-w-7xl mx-auto px-4">
 
         {/* Heading */}
@@ -82,11 +82,11 @@ function StatsSection() {
           transition={{ duration: 0.8 }}
           className="text-center"
         >
-          <h2 className="text-3xl md:text-5xl font-bold text-[#045097]">
+          <h2 className="text-3xl md:text-5xl font-bold text-accent">
             Our Achievements
           </h2>
 
-          <p className="mt-4 text-gray-600 max-w-2xl mx-auto">
+          <p className="mt-4 text-white max-w-2xl mx-auto">
             Delivering reliable solar energy solutions with years of expertise,
             customer trust, and proven results.
           </p>
@@ -117,13 +117,14 @@ function StatsSection() {
                 scale: 1.03,
               }}
               className={`
-                bg-gradient-to-br
+                bg-linear-to-br
                 ${item.gradient}
                 rounded-3xl
                 p-6 md:p-8
                 text-center
-                text-white
+                text-dark
                 shadow-xl
+                ring-1 ring-cyan-400
               `}
             >
               <h3 className="text-4xl md:text-6xl font-extrabold">
@@ -135,7 +136,7 @@ function StatsSection() {
 
               </h3>
 
-              <div className="w-16 h-1 bg-[#FFE205] mx-auto mt-4 rounded-full" />
+              <div className="w-16 h-1 bg-dark mx-auto mt-4 rounded-full" />
 
               <p className="mt-4 text-sm md:text-lg font-medium">
                 {item.title}

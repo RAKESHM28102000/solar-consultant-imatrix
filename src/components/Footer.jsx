@@ -11,7 +11,7 @@ import {
 
 function Footer() {
   return (
-    <footer className="bg-[#045097] text-white">
+    <footer className="text-white">
 
       <div className="max-w-7xl mx-auto px-6 py-12">
 
@@ -23,10 +23,10 @@ function Footer() {
             <img
               src="/logo.jpeg"
               alt="iMatrix Consultancy"
-              className="h-16 bg-white rounded-lg p-1"
+              className="h-16 bg-accent rounded-lg p-1"
             />
 
-            <h2 className="mt-4 text-2xl font-bold text-[#FFE205]">
+            <h2 className="mt-4 text-2xl font-bold text-accent">
               iMatrix Consultancy
             </h2>
 
@@ -43,28 +43,28 @@ function Footer() {
             <div className="flex gap-4 mt-6">
 
               <a
-                href="https://www.instagram.com/"
+                href="https://www.instagram.com/imatrixconsultancy1"
                 target="_blank"
                 rel="noreferrer"
-                className="bg-white text-[#045097] p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
+                className="bg-white text-dark p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
               >
                 <FaFacebookF />
               </a>
 
               <a
-                href="https://www.instagram.com/"
+             href="https://www.instagram.com/imatrixconsultancy1"
                 target="_blank"
                 rel="noreferrer"
-                className="bg-white text-[#045097] p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
+                className="bg-white text-dark p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
               >
                 <FaInstagram />
               </a>
 
               <a
-                href="https://www.instagram.com/"
+                href="https://www.instagram.com/imatrixconsultancy1"
                 target="_blank"
                 rel="noreferrer"
-                className="bg-white text-[#045097] p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
+                className="bg-white text-dark p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
               >
                 <FaLinkedinIn />
               </a>
@@ -73,7 +73,7 @@ function Footer() {
                 href="https://wa.me/919884322000"
                 target="_blank"
                 rel="noreferrer"
-                className="bg-white text-[#045097] p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
+                className="bg-white text-dark p-3 rounded-full hover:bg-[#FFE205] transition duration-300"
               >
                 <FaWhatsapp />
               </a>
@@ -85,7 +85,7 @@ function Footer() {
           {/* Quick Links */}
 
           <div>
-            <h3 className="text-xl font-bold text-[#FFE205] mb-6">
+            <h3 className="text-xl font-bold text-accent mb-6">
               Quick Links
             </h3>
 
@@ -94,8 +94,8 @@ function Footer() {
               <NavLink
                 to="/"
                 className={({ isActive }) =>
-                  `transition duration-300 hover:text-[#FFE205] ${
-                    isActive ? "text-[#FFE205]" : ""
+                  `transition duration-300 hover:text-accent ${
+                    isActive ? "text-accent" : ""
                   }`
                 }
               >
@@ -105,8 +105,8 @@ function Footer() {
               <NavLink
                 to="/about"
                 className={({ isActive }) =>
-                  `transition duration-300 hover:text-[#FFE205] ${
-                    isActive ? "text-[#FFE205]" : ""
+                  `transition duration-300 hover:text-accent ${
+                    isActive ? "text-accent" : ""
                   }`
                 }
               >
@@ -116,8 +116,8 @@ function Footer() {
               <NavLink
                 to="/services"
                 className={({ isActive }) =>
-                  `transition duration-300 hover:text-[#FFE205] ${
-                    isActive ? "text-[#FFE205]" : ""
+                  `transition duration-300 hover:text-accent ${
+                    isActive ? "text-accent" : ""
                   }`
                 }
               >
@@ -127,8 +127,8 @@ function Footer() {
               <NavLink
                 to="/contact"
                 className={({ isActive }) =>
-                  `transition duration-300 hover:text-[#FFE205] ${
-                    isActive ? "text-[#FFE205]" : ""
+                  `transition duration-300 hover:text-accent ${
+                    isActive ? "text-accent" : ""
                   }`
                 }
               >
@@ -142,34 +142,34 @@ function Footer() {
           {/* Contact Details */}
 
           <div>
-            <h3 className="text-xl font-bold text-[#FFE205] mb-6">
+            <h3 className="text-xl font-bold text-accent mb-6">
               Contact Information
             </h3>
 
             <div className="space-y-5">
 
               <div className="flex items-center gap-3">
-                <FaPhoneAlt className="text-[#FFE205]" />
+                <FaPhoneAlt className="text-accent" />
                 <a
                   href="tel:9884322000"
-                  className="hover:text-[#FFE205] transition"
+                  className="hover:text-accent transition"
                 >
                   +91 98843 22000
                 </a>
               </div>
 
               <div className="flex items-center gap-3">
-                <FaEnvelope className="text-[#FFE205]" />
+                <FaEnvelope className="text-accent" />
                 <a
                   href="mailto:imatrixoffice@gmail.com"
-                  className="hover:text-[#FFE205] transition"
+                  className="hover:text-accent transition"
                 >
                   imatrixoffice@gmail.com
                 </a>
               </div>
 
               <div className="flex items-start gap-3">
-                <FaMapMarkerAlt className="text-[#FFE205] mt-1" />
+                <FaMapMarkerAlt className="text-accent mt-1" />
                 <p>
                   No.17 & 18 MCK Layout,
                   Nolambur,
@@ -188,7 +188,7 @@ function Footer() {
 
       {/* Bottom Footer */}
 
-      <div className="border-t border-[#1092CF]">
+      <div className="border-t border-[#FFD700]">
 
         <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-4">
 
@@ -199,7 +199,7 @@ function Footer() {
 
           <p className="text-sm text-center">
             Designed & Developed with ❤️ by
-            <span className="text-[#FFE205] ml-1">
+            <span className="text-accent ml-1">
               Rakesh Inspireloop Tech
             </span>
           </p>

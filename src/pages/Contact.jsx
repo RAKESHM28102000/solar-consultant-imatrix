@@ -36,19 +36,19 @@ ${formData.message}`;
   };
 
   return (
-    <section className="py-20 bg-gray-50 min-h-screen">
+    <section className="py-20 min-h-screen">
 
       <div className="max-w-7xl mx-auto px-6">
 
         <motion.h1
           initial={{ opacity: 0, y: -50 }}
           animate={{ opacity: 1, y: 0 }}
-          className="text-4xl md:text-5xl font-bold text-center text-[#045097]"
+          className="text-4xl md:text-5xl font-bold text-center text-accent"
         >
           Contact Us
         </motion.h1>
 
-        <p className="text-center text-gray-600 mt-4">
+        <p className="text-center text-white mt-4">
           Get Your Free Solar Consultation Today
         </p>
 
@@ -60,27 +60,27 @@ ${formData.message}`;
             initial={{ opacity: 0, x: -80 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7 }}
-            className="bg-white rounded-2xl shadow-xl p-8"
+            className="ring-2 bg-accent rounded-2xl shadow-xl p-8"
           >
 
-            <h2 className="text-3xl font-bold text-[#045097] mb-8">
+            <h2 className="text-3xl font-bold text-dark mb-8">
               Contact Information
             </h2>
 
             <div className="space-y-6">
 
               <div className="flex items-center gap-4">
-                <FaPhoneAlt className="text-[#1092CF] text-xl" />
+                <FaPhoneAlt className="text-dark text-xl" />
                 <span>9884322000</span>
               </div>
 
               <div className="flex items-center gap-4">
-                <FaEnvelope className="text-[#1092CF] text-xl" />
+                <FaEnvelope className="text-dark text-xl" />
                 <span>imatrixoffice@gmail.com</span>
               </div>
 
               <div className="flex items-start gap-4">
-                <FaMapMarkerAlt className="text-[#1092CF] text-xl mt-1" />
+                <FaMapMarkerAlt className="text-dark text-xl mt-1" />
                 <span>
                   No.17 & 18 MCK Layout,
                   <br />
@@ -94,7 +94,7 @@ ${formData.message}`;
             </div>
 
             <div className="mt-10">
-              <h3 className="font-bold text-[#045097] text-xl mb-3">
+              <h3 className="font-bold text-dark text-xl mb-3">
                 Business Hours
               </h3>
 
@@ -110,10 +110,10 @@ ${formData.message}`;
             initial={{ opacity: 0, x: 80 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7 }}
-            className="bg-white rounded-2xl shadow-xl p-8"
+            className="ring-2 ring-amber-300 rounded-2xl shadow-xl p-8"
           >
 
-            <h2 className="text-3xl font-bold text-[#045097] mb-8">
+            <h2 className="text-3xl font-bold text-accent mb-8">
               Send Enquiry
             </h2>
 
@@ -125,7 +125,7 @@ ${formData.message}`;
                 placeholder="Your Name"
                 value={formData.name}
                 onChange={handleChange}
-                className="w-full border border-gray-300 rounded-lg p-4 focus:outline-none focus:border-[#1092CF]"
+                className="w-full border text-accent border-amber-300 rounded-lg p-4 focus:outline-none focus:border-amber-300]"
                 required
               />
 
@@ -135,7 +135,7 @@ ${formData.message}`;
                 placeholder="Your Email"
                 value={formData.email}
                 onChange={handleChange}
-                className="w-full border border-gray-300 rounded-lg p-4 focus:outline-none focus:border-[#1092CF]"
+                className="w-full border  text-accent border-amber-300 rounded-lg p-4 focus:outline-none focus:border-amber-300]"
                 required
               />
 
@@ -145,13 +145,13 @@ ${formData.message}`;
                 placeholder="Your Message"
                 value={formData.message}
                 onChange={handleChange}
-                className="w-full border border-gray-300 rounded-lg p-4 focus:outline-none focus:border-[#1092CF]"
+                className="w-full border  text-accent border-amber-300 rounded-lg p-4 focus:outline-none focus:border-amber-300]"
                 required
               ></textarea>
 
               <button
                 onClick={sendWhatsApp}
-                className="w-full flex justify-center items-center gap-3 bg-green-500 hover:bg-green-600 text-white py-4 rounded-lg font-semibold transition-all duration-300"
+                className="w-full flex justify-center items-center gap-3 bg-accent text-dark hover:bg-white text-white py-4 rounded-lg font-semibold transition-all duration-300"
               >
                 <FaWhatsapp />
                 Send via WhatsApp
@@ -170,7 +170,7 @@ ${formData.message}`;
           <iframe
             title="Google Map"
             src="https://maps.google.com/maps?q=No.17%20MCK%20Layout,Nolambur,Chennai&t=&z=13&ie=UTF8&iwloc=&output=embed"
-            className="w-full h-[450px] rounded-2xl shadow-xl"
+            className="w-full h-112.5 rounded-2xl ring-2 ring-amber-300 shadow-xl"
             loading="lazy"
           ></iframe>
 

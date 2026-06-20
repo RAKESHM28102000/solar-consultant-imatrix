@@ -108,16 +108,16 @@ function Services() {
       </section>
 
       {/* Services Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20">
 
         <div className="max-w-7xl mx-auto px-6">
 
           <div className="text-center mb-14">
-            <h2 className="text-4xl font-bold text-[#045097]">
+            <h2 className="text-4xl font-bold text-accent">
               What We Offer
             </h2>
 
-            <p className="mt-4 text-gray-600">
+            <p className="mt-4 text-white">
               End-to-End Solar Energy Solutions
             </p>
           </div>
@@ -129,7 +129,7 @@ function Services() {
                 key={index}
                 data-aos="zoom-in"
                 whileHover={{ y: -10 }}
-                className="bg-white rounded-2xl overflow-hidden shadow-lg"
+                className="ring-1 ring-cyan-400 shadow-green-400 rounded-2xl overflow-hidden shadow-lg"
               >
                 <img
                   src={service.image}
@@ -139,11 +139,11 @@ function Services() {
 
                 <div className="p-6">
 
-                  <h3 className="text-2xl font-bold text-[#045097] mb-4">
+                  <h3 className="text-2xl font-bold text-accent mb-4">
                     {service.title}
                   </h3>
 
-                  <p className="text-gray-600 mb-5">
+                  <p className="text-white mb-5">
                     {service.description}
                   </p>
 
@@ -152,10 +152,10 @@ function Services() {
                     {service.features.map((feature, idx) => (
                       <li
                         key={idx}
-                        className="flex items-center gap-2 text-gray-700"
+                        className="flex items-center gap-2 text-accent"
                       >
-                        <span className="text-[#FFE205] text-xl">
-                          ✔
+                        <span className="text-accent text-xl">
+                          ⚡
                         </span>
                         {feature}
                       </li>
@@ -174,13 +174,13 @@ function Services() {
       </section>
 
       {/* Why Choose Our Services */}
-      <section className="py-20 bg-white">
+      <section className="py-20">
 
         <div className="max-w-7xl mx-auto px-6">
 
           <div className="text-center mb-14">
 
-            <h2 className="text-4xl font-bold text-[#045097]">
+            <h2 className="text-4xl font-bold text-accent">
               Why Choose Our Services?
             </h2>
 
@@ -209,13 +209,13 @@ function Services() {
               <div
                 key={index}
                 data-aos="fade-up"
-                className="p-8 bg-gray-50 rounded-xl shadow-md hover:shadow-xl transition"
+                className="p-8 ring-1 ring-cyan-400 shadow-green-400 rounded-xl shadow-lg hover:shadow-xl transition"
               >
-                <h3 className="text-xl font-bold text-[#1092CF] mb-3">
+                <h3 className="text-xl font-bold text-accent mb-3">
                   {item.title}
                 </h3>
 
-                <p className="text-gray-600">
+                <p className="text-white">
                   {item.desc}
                 </p>
               </div>
@@ -230,11 +230,11 @@ function Services() {
       {/* Process Section */}
       <Process />
       {/* CTA Section */}
-      <section className="py-20 bg-linear-to-r from-[#045097] to-[#1092CF]">
+      <section className="py-20 ">
 
         <div className="max-w-5xl mx-auto text-center px-6">
 
-          <h2 className="text-4xl md:text-5xl font-bold text-[#FFE205]">
+          <h2 className="text-4xl md:text-5xl font-bold text-accent">
             Ready to Go Solar?
           </h2>
 
@@ -244,7 +244,7 @@ function Services() {
           </p>
                   <Link
             to="/contact"
-            className="inline-block mt-8 bg-[#FFE205] text-[#045097] font-bold px-8 py-4 rounded-full 
+            className="inline-block mt-8 bg-accent text-dark font-bold px-8 py-4 rounded-full 
             hover:scale-105 transition duration-300"
              >
             Get Free Consultation

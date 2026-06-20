@@ -31,7 +31,7 @@ function FloatingButtons() {
     <>
       {/* Desktop */}
 
-      <div className="hidden md:flex fixed right-5 bottom-8 z-[9999] flex-col gap-3">
+      <div className="hidden md:flex fixed right-5 bottom-8 z-9999 flex-col gap-3">
 
         <a
           href="https://wa.me/918807757242"
@@ -44,7 +44,7 @@ function FloatingButtons() {
 
         <a
           href="tel:8807757242"
-          className="w-14 h-14 rounded-full bg-[#1092CF] text-white flex items-center justify-center shadow-xl hover:scale-110 transition"
+          className="w-14 h-14 rounded-full bg-accent text-white flex items-center justify-center shadow-xl hover:scale-110 transition"
         >
           <FaPhoneAlt />
         </a>
@@ -59,7 +59,7 @@ function FloatingButtons() {
         {showTop && (
           <button
             onClick={scrollTop}
-            className="w-14 h-14 rounded-full bg-[#FFE205] text-[#045097] flex items-center justify-center shadow-xl hover:scale-110 transition"
+            className="w-14 h-14 rounded-full bg-accent text-dark flex items-center justify-center shadow-xl hover:scale-110 transition"
           >
             <FaArrowUp />
           </button>
@@ -98,7 +98,7 @@ function FloatingButtons() {
           {showTop && (
             <button
               onClick={scrollTop}
-              className="w-10 h-10 rounded-full bg-[#FFE205] text-[#045097] flex items-center justify-center"
+              className="w-10 h-10 rounded-full bg-accent text-dark flex items-center justify-center"
             >
               <FaArrowUp />
             </button>

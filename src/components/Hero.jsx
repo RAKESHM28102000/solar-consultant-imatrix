@@ -18,7 +18,7 @@ function Hero() {
           animate={{ opacity: 1, y: 0 }}
           className="text-center px-4"
         >
-          <h1 className="text-5xl md:text-7xl font-bold text-[#FFE205]">
+          <h1 className="text-5xl md:text-7xl font-bold text-accent">
             Power Your Future
           </h1>
 
@@ -27,7 +27,7 @@ function Hero() {
             Businesses & Industries
           </p>
 
-          <button className="mt-8 bg-[#FFE205] text-[#045097] px-8 py-4 rounded-full font-bold">
+          <button className="mt-8 bg-accent text-dark px-8 py-4 rounded-full font-bold">
             Free Site Survey
           </button>
         </motion.div>
