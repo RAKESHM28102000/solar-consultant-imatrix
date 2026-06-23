@@ -156,7 +156,7 @@ function Home() {
               className="bg-dark text-white ring-2 ring-amber-500 rounded-3xl p-8 flex flex-col justify-center"
             >
               <h3 className="text-5xl font-bold text-accent">
-                25+
+                30+
               </h3>
 
               <p className="mt-3">
@@ -221,9 +221,9 @@ function Home() {
           {[
             "18+ Years Experience",
             "Tier-1 Solar Panels",
-            "Certified Team",
+            "Inhouse Certified Team",
             "Warranty Support",
-            "Fast Installation",
+            "Timely Installation",
           ].map((item, index) => (
             <motion.div
               whileHover={{ y: -10 }}

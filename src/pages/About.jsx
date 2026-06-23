@@ -66,7 +66,9 @@ function About() {
                 committed to helping customers achieve energy independence
                 through reliable and cost-effective solar power systems.
               </p>
-
+               <p className="text-white leading-8 mb-5">We have inhouse installation team which results in timely completion. This also helps reducing time on service calls
+               </p>
+ 
               <p className="text-white leading-8">
                 With extensive experience in the renewable energy sector,
                 we provide complete solar solutions from consultation and
@@ -311,13 +313,13 @@ function About() {
 
             {[
               "18+ Years Experience",
-              "Certified Installation Team",
+              "Inhouse Certified Team",
               "Premium Tier-1 Solar Panels",
               "Competitive Pricing",
               "Excellent After-Sales Support",
               "Customized Solar Designs",
               "Warranty Support",
-              "Fast Installation",
+              "Timely Installation",
               "End-to-End Project Management",
               "Transparent Process",
             ].map((item, index) => (

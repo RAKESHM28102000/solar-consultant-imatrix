@@ -102,7 +102,7 @@ function Navbar() {
 
           <button
             onClick={() => setMenu(!menu)}
-            className="md:hidden text-white p-2"
+            className="md:hidden text-accent p-2"
           >
             <motion.div
               animate={{ rotate: menu ? 180 : 0 }}

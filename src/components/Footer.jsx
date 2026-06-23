@@ -200,7 +200,14 @@ function Footer() {
           <p className="text-sm text-center">
             Designed & Developed with ❤️ by
             <span className="text-accent ml-1">
-              Rakesh Inspireloop Tech
+              <a
+                href="https://inspireloop.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-accent transition"
+              >
+                Rakesh Inspireloop Tech
+              </a>
             </span>
           </p>
 

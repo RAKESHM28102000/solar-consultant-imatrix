@@ -52,20 +52,20 @@ function StatsSection() {
     {
       number: 600,
       suffix: "+",
-      title: "Solar Installations",
-      gradient: "from-white to-white",
+      title: "Solar Power",
+      gradient: "from-[#D4AF37] to-[#FFD700]",
     },
     {
       number: 1000,
       suffix: "+",
-      title: "Happy Customers",
+      title: "Solar Power & Solar Water Heater",
       gradient: "from-[#D4AF37] to-[#FFD700]",
     },
     {
-      number: 25,
+      number: 30,
       suffix: "+",
       title: "Years System Life",
-      gradient: "from-white to-white",
+      gradient: "from-[#D4AF37] to-[#FFD700]",
     },
   ];
 
