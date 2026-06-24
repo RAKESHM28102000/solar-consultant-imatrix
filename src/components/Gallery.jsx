@@ -134,7 +134,7 @@ function Gallery() {
                 inset-0
                 bg-black/95
                 backdrop-blur-md
-                z-[9999]
+                z-9999
                 flex
                 items-center
                 justify-center
@@ -154,7 +154,7 @@ function Gallery() {
                   w-12
                   h-12
                   rounded-full
-                  bg-gradient-to-r
+                  bg-linear-to-r
                   from-yellow-600
                   to-yellow-400
                   text-black
@@ -196,7 +196,7 @@ function Gallery() {
                   rounded-3xl
                   border-2
                   border-yellow-500
-                  shadow-[0_0_50px_rgba(255,215,0,0.3)]
+                  shadow-green-500
                 "
               />
             </motion.div>
