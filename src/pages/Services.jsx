@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import Process from "../components/Process";
 import { Link } from "react-router-dom";
-
+import Gallery from "../components/Gallery";
 function Services() {
   const services = [
     {
@@ -229,6 +229,9 @@ function Services() {
 
       {/* Process Section */}
       <Process />
+       
+ {/* Gallery Section */}
+ <Gallery />
       {/* CTA Section */}
       <section className="py-20 ">
 
